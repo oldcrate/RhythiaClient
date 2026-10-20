@@ -799,6 +799,13 @@ public partial class SettingsProfile
             Title = "Space Hit Effects",
             Description = "Toggles note hit effects for the game space",
             Section = SettingsSection.Spaces,
+            UpdateAction = (_, init) =>
+            {
+                if ((bool)SpaceHitEffects.GetVariant())
+                {
+                    CustomSpaceColor.SetVariant(false);
+                }
+            },
         };
 
         SpaceEffects = new(true)

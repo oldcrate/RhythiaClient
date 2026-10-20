@@ -339,7 +339,6 @@ visible = false
 z_index = 1
 
 [node name="Settings" type="ColorRect" parent="." unique_id=1393582030 node_paths=PackedStringArray("ImportNightlyDialog", "UserFolderDialog")]
-visible = false
 auto_translate_mode = 1
 z_index = 1
 anchors_preset = 15
