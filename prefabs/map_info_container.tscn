@@ -191,7 +191,6 @@ artistLink = NodePath("Info/Control/Background/ArtistLink")
 exportButton = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Export")
 favoriteButton = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Favorite")
 videoButton = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Video")
-videoDialog = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Video/VideoDialog")
 copyButton = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Copy")
 copyDialog = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Copy/CopyDialog")
 deleteButton = NodePath("Info/Control/infoControl/infoSubholder/Buttons/Delete")
@@ -446,15 +445,13 @@ icon = ExtResource("5_1m5pv")
 icon_alignment = 1
 
 [node name="Video" type="Button" parent="Info/Control/infoControl/infoSubholder/Buttons" unique_id=1985048325]
-visible = false
 layout_mode = 2
-tooltip_text = "Add Video"
+tooltip_text = "Disable Video Background"
 focus_mode = 0
 mouse_default_cursor_shape = 2
 theme = ExtResource("4_4d08m")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_constants/icon_max_width = 24
-disabled = true
 icon = ExtResource("6_g02bu")
 icon_alignment = 1
 

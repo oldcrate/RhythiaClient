@@ -59,4 +59,6 @@ public partial class Constants : Node
         { "English (United States)", "en_US" },
         { "Italian (Italy)", "it_IT" },
     };
+
+    public static readonly string[] SUPPORTED_VIDEO_EXTENSIONS = ["mp4", "mkv", "webm"]; // in order of preference
 }
