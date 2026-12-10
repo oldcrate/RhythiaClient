@@ -857,6 +857,7 @@ public partial class Runner : Node3D
         VideoPlayer = player;
 
         VideoViewport.AddChild(VideoPlayer);
+        VideoMesh.Visible = true;
     }
 
     private async Task destroyVideoPlayer()
@@ -872,6 +873,7 @@ public partial class Runner : Node3D
         await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
 
         VideoPlayer = null;
+        VideoMesh.Visible = false;
     }
 
     /// <summary>
