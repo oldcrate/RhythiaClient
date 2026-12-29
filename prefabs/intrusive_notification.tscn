@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://m22j64ltappn"]
+
+[ext_resource type="Texture2D" uid="uid://mk5gdk1y72el" path="res://textures/ui/cat0.png" id="1_dw3j0"]
+[ext_resource type="Theme" uid="uid://dhuhu3mmaew1a" path="res://themes/theme.tres" id="1_ky6si"]
+[ext_resource type="Script" uid="uid://dv3h1d6gwopdc" path="res://scripts/ui/menu/IntrusiveNotification.cs" id="1_re3gg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_08qlu"]
+bg_color = Color(0, 0, 0, 0.8627451)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+
+[node name="IntrusiveNotification" type="TextureRect" unique_id=2006535066 node_paths=PackedStringArray("msgLabel", "buttonContainer", "buttonTemplate", "flatButtonTemplate", "textHolder", "textMarginContainer")]
+anchors_preset = -1
+offset_right = 250.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_dw3j0")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("1_re3gg")
+msgLabel = NodePath("TextHolder/MarginContainer/VBoxContainer/Message")
+buttonContainer = NodePath("TextHolder/MarginContainer/VBoxContainer/Buttons")
+buttonTemplate = NodePath("TextHolder/MarginContainer/VBoxContainer/Buttons/ButtonTemplate")
+flatButtonTemplate = NodePath("TextHolder/MarginContainer/VBoxContainer/Buttons/FlatButtonTemplate")
+textHolder = NodePath("TextHolder")
+textMarginContainer = NodePath("TextHolder/MarginContainer")
+
+[node name="TextHolder" type="PanelContainer" parent="." unique_id=1236161560]
+show_behind_parent = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4
+anchor_top = 0.3
+anchor_right = 0.4
+anchor_bottom = 0.3
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_08qlu")
+
+[node name="MarginContainer" type="MarginContainer" parent="TextHolder" unique_id=1462026955]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextHolder/MarginContainer" unique_id=1214216163]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Message" type="RichTextLabel" parent="TextHolder/MarginContainer/VBoxContainer" unique_id=858143942]
+layout_mode = 2
+mouse_filter = 1
+bbcode_enabled = true
+text = "Text goes here"
+fit_content = true
+
+[node name="Buttons" type="HBoxContainer" parent="TextHolder/MarginContainer/VBoxContainer" unique_id=932247996]
+layout_mode = 2
+alignment = 2
+
+[node name="FlatButtonTemplate" type="Button" parent="TextHolder/MarginContainer/VBoxContainer/Buttons" unique_id=2065729162]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_ky6si")
+theme_type_variation = &"FlatButton"
+theme_override_colors/font_color = Color(0.4896224, 0.48962218, 0.48962218, 1)
+theme_override_font_sizes/font_size = 13
+text = "Button"
+flat = true
+
+[node name="ButtonTemplate" type="Button" parent="TextHolder/MarginContainer/VBoxContainer/Buttons" unique_id=207016914]
+visible = false
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_ky6si")
+text = "Button"
